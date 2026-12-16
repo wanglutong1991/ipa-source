@@ -1,0 +1,87 @@
+{
+  "name": "拾光 · 软件测试源",
+  "identifier": "io.github.wanglutong1991.ipa-source.test",
+  "subtitle": "双版本对照 · 兼容性与回归测试",
+  "description": "仅收录普通开源应用。每款保留新版和基准版，安装包从作者发布页下载。与日常源独立，不收集测试记录。",
+  "sourceURL": "https://wanglutong1991.github.io/ipa-source/test.json",
+  "website": "https://github.com/wanglutong1991/ipa-source",
+  "iconURL": "https://wanglutong1991.github.io/ipa-source/source-icon.png",
+  "tintColor": "#00776B",
+  "apps": [
+    {
+      "name": "SwiftUI Calculator",
+      "bundleIdentifier": "com.c12n.calculator",
+      "developerName": "c12n",
+      "subtitle": "计算器 · 历史记录与单位换算",
+      "localizedDescription": "比较两版四则运算结果，并在新版验证历史记录和单位换算。",
+      "iconURL": "https://raw.githubusercontent.com/c12n/swiftui-calculator/v1.1.1/Calculator/Assets.xcassets/AppIcon.appiconset/AppIcon1024.png",
+      "tintColor": "#1966C1",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "buildVersion": "3",
+          "date": "2026-10-26",
+          "localizedDescription": "新版增加计算历史、单位换算与双栏布局。",
+          "downloadURL": "https://github.com/c12n/swiftui-calculator/releases/download/v1.1.1/Calculator.ipa",
+          "size": 387573,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.1",
+          "buildVersion": "1",
+          "date": "2026-10-26",
+          "localizedDescription": "基准版：复核基础运算、横竖屏和深浅色切换。",
+          "downloadURL": "https://github.com/c12n/swiftui-calculator/releases/download/v1.0.1/Calculator.ipa",
+          "size": 262275,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.1.1",
+      "versionDate": "2026-10-26",
+      "downloadURL": "https://github.com/c12n/swiftui-calculator/releases/download/v1.1.1/Calculator.ipa",
+      "size": 387573
+    },
+    {
+      "name": "LexiPulse",
+      "bundleIdentifier": "com.lexipulse.app",
+      "developerName": "HRuler19",
+      "subtitle": "词汇练习 · 搜索与本地导入",
+      "localizedDescription": "使用虚构词条对照搜索范围、导入确认与离线保存。",
+      "iconURL": "https://raw.githubusercontent.com/HRuler19/Lingo-reflex/v1.2.0/public/icon-512.png",
+      "tintColor": "#00776B",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "buildVersion": "1",
+          "date": "2026-08-28",
+          "localizedDescription": "新版搜索涵盖译文，并在导入前检查内容、询问确认。",
+          "downloadURL": "https://github.com/HRuler19/Lingo-reflex/releases/download/v1.2.0/LexiPulse-1.2.0-unsigned.ipa",
+          "size": 1277118,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.1.0",
+          "buildVersion": "1",
+          "date": "2026-08-23",
+          "localizedDescription": "基准版：检查词条录入、练习和本地保存。",
+          "downloadURL": "https://github.com/HRuler19/Lingo-reflex/releases/download/v1.1.0/LexiPulse-1.1.0-unsigned.ipa",
+          "size": 1275750,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.2.0",
+      "versionDate": "2026-08-28",
+      "downloadURL": "https://github.com/HRuler19/Lingo-reflex/releases/download/v1.2.0/LexiPulse-1.2.0-unsigned.ipa",
+      "size": 1277118
+    }
+  ],
+  "news": []
+}
