@@ -9,10 +9,10 @@
   "tintColor": "#00776B",
   "apps": [
     {
-      "name": "SwiftUI Calculator",
+      "name": "AASwiftUI Calculator",
       "bundleIdentifier": "com.c12n.calculator",
       "developerName": "c12n",
-      "subtitle": "计算器 · 历史记录与单位换算",
+      "subtitle": "AA计算器 · 🧳",
       "localizedDescription": "比较两版四则运算结果，并在新版验证历史记录和单位换算。",
       "iconURL": "https://raw.githubusercontent.com/c12n/swiftui-calculator/v1.1.1/Calculator/Assets.xcassets/AppIcon.appiconset/AppIcon1024.png",
       "tintColor": "#1966C1",
