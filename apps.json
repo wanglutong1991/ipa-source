@@ -9,6 +9,35 @@
   "tintColor": "#1757C9",
   "apps": [
     {
+      "name": "全局高刷",
+      "bundleIdentifier": "com.yoroin.globalrefresh",
+      "developerName": "Yoroin / CaiWanFeng",
+      "subtitle": "画中画悬浮窗 · 适用于 ProMotion 屏幕",
+      "localizedDescription": "通过画中画悬浮窗辅助高刷新率显示。60Hz 屏幕不能变为 120Hz，实际帧率由设备、系统及前台应用决定。未在 LiveContainer 内实测。\n维护项目：https://github.com/Yoroin/GlobalRefresh-PiP\n原项目：https://github.com/CaiWanFeng/PiP",
+      "iconURL": "https://raw.githubusercontent.com/Yoroin/GlobalRefresh-PiP/v1.1.1/assets/app-icon.png",
+      "tintColor": "#147ADC",
+      "downloadURL": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.1/GlobalRefresh_1.1.1_2026100902_unsigned.ipa",
+      "version": "1.1.1",
+      "versionDate": "2026-10-08",
+      "size": 7763893,
+      "versions": [
+        {
+          "version": "1.1.1",
+          "buildVersion": "2026100902",
+          "date": "2026-10-08",
+          "size": 7763893,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.1/GlobalRefresh_1.1.1_2026100902_unsigned.ipa"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "用于获取快捷指令链接"
+        }
+      }
+    },
+    {
       "name": "FlashDeck",
       "bundleIdentifier": "com.hq.FlashDeck",
       "developerName": "FlashDeck Maintainers",
