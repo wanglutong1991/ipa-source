@@ -1,0 +1,472 @@
+{
+  "name": "拾光 · 日常休闲",
+  "identifier": "io.github.wanglutong1991.ipa-source.leisure",
+  "subtitle": "摄影、音乐、阅读与视频",
+  "description": "不含游戏的 iPhone 休闲应用。主源已包含全部条目，无需重复订阅。",
+  "sourceURL": "https://wanglutong1991.github.io/ipa-source/leisure.json",
+  "website": "https://github.com/wanglutong1991/ipa-source/blob/main/leisure.json",
+  "tintColor": "#843F60",
+  "apps": [
+    {
+      "name": "小果影视",
+      "bundleIdentifier": "com.yingshib.xg",
+      "developerName": "Xanerix",
+      "subtitle": "GuoApp · 画中画追剧",
+      "localizedDescription": "内置红果，其他来源在「我的 → 模块」中管理。打开「设置 → 播放 → 离开应用时自动小窗」，解码方式选「默认」，可试视频画中画。",
+      "iconURL": "https://raw.githubusercontent.com/Xanerix/guoapp/app-v2.0.6-118/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "#16765C",
+      "versions": [
+        {
+          "version": "2.0.6",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.6-118/guoapp-2.0.6%2B118-ios-unsigned.ipa",
+          "size": 49682434,
+          "minOSVersion": "15.5",
+          "buildVersion": "118"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.0.6",
+      "versionDate": "2026-12-02",
+      "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.6-118/guoapp-2.0.6%2B118-ios-unsigned.ipa",
+      "size": 49682434
+    },
+    {
+      "name": "Marco Movie",
+      "bundleIdentifier": "com.pilipala.marcoMovie",
+      "developerName": "Pilipala9919",
+      "subtitle": "聚合点播与直播 · 画中画",
+      "localizedDescription": "需自行导入有权使用的片源或直播列表。可跨源搜索、选集和续播。播放时优先用 AVPlayer，部分格式切到 MPV 后无法开启系统画中画。",
+      "iconURL": "https://raw.githubusercontent.com/Pilipala9919/MarcoMovie/ios-v0.8.12/docs/images/app-icon-512.png",
+      "tintColor": "#9B6727",
+      "versions": [
+        {
+          "version": "0.8.12",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.12/MarcoMovie-0.8.12-ios-iphone-ipad-unsigned.ipa",
+          "size": 62500967,
+          "minOSVersion": "15.0",
+          "buildVersion": "119"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "用于扫描电视或电脑端二维码，快速绑定 WebDAV 与局域网同步配置。",
+          "NSFaceIDUsageDescription": "用于解锁隐私空间并保护本地收藏与观看记录。",
+          "NSLocalNetworkUsageDescription": "用于发现局域网投屏电视（DLNA/AirPlay）、局域网点对点同步及连接局域网 Emby 服务器与片源。",
+          "NSPhotoLibraryUsageDescription": "用于从系统相册选取个人中心头像照片。"
+        }
+      },
+      "version": "0.8.12",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.12/MarcoMovie-0.8.12-ios-iphone-ipad-unsigned.ipa",
+      "size": 62500967
+    },
+    {
+      "name": "Cineo",
+      "bundleIdentifier": "com.benson.cineo.cineoFlutter",
+      "developerName": "benson-singapore",
+      "subtitle": "多源搜片 · 画中画",
+      "localizedDescription": "初次打开是演示片库。请在「视频源」添加兼容 MacCMS 的授权来源并设为默认。播放页可切换线路、进入系统画中画。",
+      "iconURL": "https://raw.githubusercontent.com/benson-singapore/cineo-flutter/v1.3.13/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "#435CA6",
+      "versions": [
+        {
+          "version": "1.3.13",
+          "date": "2026-12-13",
+          "downloadURL": "https://github.com/benson-singapore/cineo-flutter/releases/download/v1.3.13/Cineo-v1.3.13-ios-unsigned.ipa",
+          "size": 9396924,
+          "minOSVersion": "15.0",
+          "buildVersion": "20"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.3.13",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://github.com/benson-singapore/cineo-flutter/releases/download/v1.3.13/Cineo-v1.3.13-ios-unsigned.ipa",
+      "size": 9396924
+    },
+    {
+      "name": "Silverphase",
+      "bundleIdentifier": "com.silverphase.editor",
+      "developerName": "akinal5765-byte",
+      "subtitle": "胶片调色与冲印",
+      "localizedDescription": "尝试不同的胶片、相纸、颗粒和画幅，把手机拍的日常照片做成胶片风格。照片在设备上处理。",
+      "iconURL": "https://raw.githubusercontent.com/akinal5765-byte/Silverphase/v1.1.1/screenshots/app-icon.png",
+      "tintColor": "#925225",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-11-02",
+          "downloadURL": "https://github.com/akinal5765-byte/Silverphase/releases/download/v1.1.1/Silverphase-1.1.1-iOS-unsigned.ipa",
+          "size": 92284015,
+          "minOSVersion": "18.0",
+          "buildVersion": "3"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "将你选择的胶片成片保存到照片图库。"
+        }
+      },
+      "version": "1.1.1",
+      "versionDate": "2026-11-02",
+      "downloadURL": "https://github.com/akinal5765-byte/Silverphase/releases/download/v1.1.1/Silverphase-1.1.1-iOS-unsigned.ipa",
+      "size": 92284015
+    },
+    {
+      "name": "ClassiPod",
+      "bundleIdentifier": "com.adeeteya.classipod",
+      "developerName": "Aditya R",
+      "subtitle": "复古转盘听歌",
+      "localizedDescription": "用经典转盘风格的界面听自己的本地音乐。需要先准备可访问的音频文件，不含曲库。",
+      "iconURL": "https://raw.githubusercontent.com/adeeteya/Classipod/2.1.0/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "tintColor": "#536989",
+      "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-10-01",
+          "downloadURL": "https://github.com/adeeteya/Classipod/releases/download/2.1.0/Classipod-iOS.ipa",
+          "size": 11273363,
+          "minOSVersion": "15.0",
+          "buildVersion": "27"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "Runner requires access to media library"
+        }
+      },
+      "version": "2.1.0",
+      "versionDate": "2026-10-01",
+      "downloadURL": "https://github.com/adeeteya/Classipod/releases/download/2.1.0/Classipod-iOS.ipa",
+      "size": 11273363
+    },
+    {
+      "name": "知新 ZFeed",
+      "bundleIdentifier": "com.mcxen.ZFeed",
+      "developerName": "mcxen",
+      "subtitle": "中文 RSS 与长文",
+      "localizedDescription": "聚合喜欢的网站和专栏。支持本地 RSS 订阅，无需账号即可阅读；也可选用 Feedly 或 Inoreader。",
+      "iconURL": "https://raw.githubusercontent.com/mcxen/ZFeed/v0.0.4/src/assets/images/icon.png",
+      "tintColor": "#147461",
+      "versions": [
+        {
+          "version": "0.0.4",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/mcxen/ZFeed/releases/download/v0.0.4/zfeed-v0.0.4-unsigned.ipa",
+          "size": 16381006,
+          "minOSVersion": "16.4",
+          "buildVersion": "1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Allow app to access your camera",
+          "NSFaceIDUsageDescription": "Allow app to access your Face ID biometric data.",
+          "NSMicrophoneUsageDescription": "Allow app to access your microphone",
+          "NSPhotoLibraryAddUsageDescription": "Allow app to save photos",
+          "NSPhotoLibraryUsageDescription": "允许知新访问你的照片，以便保存文章配图。"
+        }
+      },
+      "version": "0.0.4",
+      "versionDate": "2026-12-02",
+      "downloadURL": "https://github.com/mcxen/ZFeed/releases/download/v0.0.4/zfeed-v0.0.4-unsigned.ipa",
+      "size": 16381006
+    },
+    {
+      "name": "NipaPlay",
+      "bundleIdentifier": "com.aimessoft.nipaplay",
+      "developerName": "AimesSoft",
+      "subtitle": "本地视频与多字幕",
+      "localizedDescription": "播放自己的视频，切换字幕和音轨，也可连接个人媒体库。应用不附带影视资源。",
+      "iconURL": "https://raw.githubusercontent.com/AimesSoft/NipaPlay-Reload/v1.11.13/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "#3E6298",
+      "versions": [
+        {
+          "version": "1.11.13",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/AimesSoft/NipaPlay-Reload/releases/download/v1.11.13/NipaPlay_1.11.13_iOS_arm64.ipa",
+          "size": 86748921,
+          "minOSVersion": "15.0",
+          "buildVersion": "1.11.13"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "NipaPlay 需要使用相机拍摄远程访问二维码以连接共享媒体库和遥控器。",
+          "NSDocumentsFolderUsageDescription": "NipaPlay 需要访问文稿目录以管理您的文件。",
+          "NSLocalNetworkUsageDescription": "NipaPlay 需要访问本地网络以发现局域网设备、启用远程访问并共享本机媒体库。",
+          "NSPhotoLibraryAddUsageDescription": "NipaPlay 需要将截图保存到相册。",
+          "NSPhotoLibraryUsageDescription": "NipaPlay需要访问您的相册以上传和选择视频文件。"
+        }
+      },
+      "version": "1.11.13",
+      "versionDate": "2026-12-10",
+      "downloadURL": "https://github.com/AimesSoft/NipaPlay-Reload/releases/download/v1.11.13/NipaPlay_1.11.13_iOS_arm64.ipa",
+      "size": 86748921
+    },
+    {
+      "name": "Fladder",
+      "bundleIdentifier": "nl.jknaapen.fladder",
+      "developerName": "DonutWare",
+      "subtitle": "家庭影音库",
+      "localizedDescription": "用手机浏览和播放自己的 Jellyfin 影音库。需已有可访问的 Jellyfin 服务器及账户。",
+      "iconURL": "https://raw.githubusercontent.com/donUTware/Fladder/v0.12.1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "#4D58BF",
+      "versions": [
+        {
+          "version": "0.12.1",
+          "date": "2026-11-20",
+          "downloadURL": "https://github.com/DonutWare/Fladder/releases/download/v0.12.1/Fladder-iOS-0.12.1.ipa",
+          "size": 36768050,
+          "minOSVersion": "15.0",
+          "buildVersion": "884"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.12.1",
+      "versionDate": "2026-11-20",
+      "downloadURL": "https://github.com/DonutWare/Fladder/releases/download/v0.12.1/Fladder-iOS-0.12.1.ipa",
+      "size": 36768050
+    },
+    {
+      "name": "JellyBook",
+      "bundleIdentifier": "com.KaraWilson.JellyBook",
+      "developerName": "JellyBookOrg",
+      "subtitle": "家庭书库与漫画",
+      "localizedDescription": "连接自己的 Jellyfin 服务器，阅读书籍和漫画。需已有个人书库和登录账号。",
+      "iconURL": "https://raw.githubusercontent.com/JellyBookOrg/JellyBook/v1.4.2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "#8A519A",
+      "versions": [
+        {
+          "version": "1.4.2",
+          "date": "2026-10-26",
+          "downloadURL": "https://github.com/JellyBookOrg/JellyBook/releases/download/v1.4.2/JellyBook-Release.ipa",
+          "size": 14674453,
+          "minOSVersion": "15.0",
+          "buildVersion": "28"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryUsageDescription": "Allow user to upload images to their server or local device to change ebook covers"
+        }
+      },
+      "version": "1.4.2",
+      "versionDate": "2026-10-26",
+      "downloadURL": "https://github.com/JellyBookOrg/JellyBook/releases/download/v1.4.2/JellyBook-Release.ipa",
+      "size": 14674453
+    },
+    {
+      "name": "Anx Reader",
+      "bundleIdentifier": "com.anxcye.anxReader",
+      "developerName": "Anxcye",
+      "subtitle": "电子书阅读",
+      "localizedDescription": "导入本地电子书，整理书架、批注和阅读进度。",
+      "iconURL": "https://raw.githubusercontent.com/Anxcye/anx-reader/v1.14.0/ios/Runner/Assets.xcassets/AppIcon.appiconset/Anx-logo.png",
+      "tintColor": "#915120",
+      "versions": [
+        {
+          "version": "1.14.0",
+          "date": "2026-03-19",
+          "downloadURL": "https://github.com/Anxcye/anx-reader/releases/download/v1.14.0/Anx-Reader-ios-1.14.0-unsigned.ipa",
+          "size": 28677588,
+          "minOSVersion": "15.2",
+          "buildVersion": "6321"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "We need access to your photo library to save images.",
+          "NSPhotoLibraryUsageDescription": "We need access to your photo library to save images."
+        }
+      },
+      "version": "1.14.0",
+      "versionDate": "2026-03-19",
+      "downloadURL": "https://github.com/Anxcye/anx-reader/releases/download/v1.14.0/Anx-Reader-ios-1.14.0-unsigned.ipa",
+      "size": 28677588
+    },
+    {
+      "name": "Saber",
+      "bundleIdentifier": "com.adilhanney.saber",
+      "developerName": "Saber",
+      "subtitle": "手写笔记",
+      "localizedDescription": "手写、画图、标注文档。可离线记录笔记。",
+      "iconURL": "https://raw.githubusercontent.com/Saber-notes/saber/v1.38.0/assets/icon/icon.png",
+      "tintColor": "#2460A7",
+      "versions": [
+        {
+          "version": "1.38.0",
+          "date": "2026-11-21",
+          "downloadURL": "https://github.com/saber-notes/saber/releases/download/v1.38.0/Saber_v1.38.0.ipa",
+          "size": 41255445,
+          "minOSVersion": "15.0",
+          "buildVersion": "138000"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryUsageDescription": "Include your photos in your notes",
+          "NSCameraUsageDescription": "Take photos to add to your notes"
+        }
+      },
+      "version": "1.38.0",
+      "versionDate": "2026-11-21",
+      "downloadURL": "https://github.com/saber-notes/saber/releases/download/v1.38.0/Saber_v1.38.0.ipa",
+      "size": 41255445
+    },
+    {
+      "name": "Aidoku",
+      "bundleIdentifier": "app.aidoku.Aidoku",
+      "developerName": "Aidoku",
+      "subtitle": "漫画阅读器",
+      "localizedDescription": "管理本地或个人授权的漫画库。这里只提供阅读器，不附带漫画和第三方内容源。",
+      "iconURL": "https://aidoku.app/images/apple-touch-icon.png",
+      "tintColor": "#915120",
+      "versions": [
+        {
+          "version": "0.9.1",
+          "date": "2026-11-30",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+          "size": 15039389,
+          "minOSVersion": "15.0",
+          "buildVersion": "2"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment",
+          "com.apple.developer.icloud-container-environment",
+          "com.apple.developer.icloud-container-identifiers",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.ubiquity-container-identifiers",
+          "com.apple.developer.ubiquity-kvstore-identifier",
+          "com.apple.developer.user-fonts"
+        ],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Aidoku needs FaceID permissions for user-defined settings",
+          "NSLocalNetworkUsageDescription": "Aidoku needs permission to connect to local Komga and Kavita servers",
+          "NSPhotoLibraryUsageDescription": "Aidoku needs permission to save pages in your photo library"
+        }
+      },
+      "version": "0.9.1",
+      "versionDate": "2026-11-30",
+      "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+      "size": 15039389
+    },
+    {
+      "name": "PiliPlus",
+      "bundleIdentifier": "com.example.piliplus",
+      "developerName": "PiliPlus",
+      "subtitle": "哔哩哔哩客户端",
+      "localizedDescription": "非官方开源客户端。账号和视频内容由原视频平台管理。",
+      "iconURL": "https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/2.2.1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "#AA3858",
+      "versions": [
+        {
+          "version": "2.2.1",
+          "date": "2026-11-14",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
+          "size": 25053075,
+          "minOSVersion": "15.0",
+          "buildVersion": "5655"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "App需要您的同意,才能访问媒体资料库",
+          "NSCameraUsageDescription": "App需要您的同意,才能访问相册",
+          "NSLocalNetworkUsageDescription": "需要访问本地网络以发现和连接 DLNA 投屏设备",
+          "NSPhotoLibraryUsageDescription": "请允许APP保存图片到相册"
+        }
+      },
+      "version": "2.2.1",
+      "versionDate": "2026-11-14",
+      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
+      "size": 25053075
+    },
+    {
+      "name": "Songloft",
+      "bundleIdentifier": "com.songloft.songloftFlutter",
+      "developerName": "Songloft",
+      "subtitle": "音乐播放器",
+      "localizedDescription": "管理和播放自己的音乐。仅提供播放器，不附带音乐内容或插件。",
+      "iconURL": "https://raw.githubusercontent.com/songloft-org/songloft-player-flutter/v2.13.15/assets/icons/app_icon.png",
+      "tintColor": "#AA3858",
+      "versions": [
+        {
+          "version": "2.13.15",
+          "date": "2026-12-04",
+          "downloadURL": "https://github.com/songloft-org/songloft-player-flutter/releases/download/v2.13.15/songloft-ios-nosign.ipa",
+          "size": 31666019,
+          "minOSVersion": "13.0",
+          "buildVersion": "1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "本地模式播放时，需要访问局域网内的设备（如小爱音箱）以支持投屏功能。"
+        }
+      },
+      "version": "2.13.15",
+      "versionDate": "2026-12-04",
+      "downloadURL": "https://github.com/songloft-org/songloft-player-flutter/releases/download/v2.13.15/songloft-ios-nosign.ipa",
+      "size": 31666019
+    },
+    {
+      "name": "Yattee",
+      "bundleIdentifier": "stream.yattee.app",
+      "developerName": "Yattee",
+      "subtitle": "视频播放器",
+      "localizedDescription": "开源视频播放器。部分在线功能取决于所连接的服务。",
+      "iconURL": "https://raw.githubusercontent.com/yattee/yattee/v1.5.1/Shared/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024.png",
+      "tintColor": "#AA3858",
+      "versions": [
+        {
+          "version": "1.5.1",
+          "date": "2024-01-28",
+          "downloadURL": "https://github.com/yattee/yattee/releases/download/v1.5.1/Yattee-1.5.1-iOS.ipa",
+          "size": 20792685,
+          "minOSVersion": "14.0",
+          "buildVersion": "174"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Need camera access to take pictures"
+        }
+      },
+      "version": "1.5.1",
+      "versionDate": "2024-01-28",
+      "downloadURL": "https://github.com/yattee/yattee/releases/download/v1.5.1/Yattee-1.5.1-iOS.ipa",
+      "size": 20792685
+    }
+  ],
+  "news": [],
+  "iconURL": "https://wanglutong1991.github.io/ipa-source/source-icon.png"
+}

@@ -1,0 +1,859 @@
+{
+  "name": "拾光 · 开源应用",
+  "identifier": "io.github.wanglutong1991.ipa-source.source",
+  "subtitle": "SideStore 个人订阅源",
+  "description": "原开源应用清单。所有条目也已收录在「拾光 · GitHub 源」总清单内。安装包来自各项目发布页或 AltStore 官方。",
+  "sourceURL": "https://wanglutong1991.github.io/ipa-source/source.json",
+  "website": "https://github.com/wanglutong1991/ipa-source/blob/main/source.json",
+  "tintColor": "#1559CF",
+  "apps": [
+    {
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer Team",
+      "subtitle": "应用容器",
+      "localizedDescription": "在一个容器中管理多款 iOS 应用。部分功能依赖系统版本，安装前请核对项目说明和权限。",
+      "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
+      "tintColor": "#5469CF",
+      "versions": [
+        {
+          "version": "3.8.0",
+          "date": "2026-07-17",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
+          "size": 4707271,
+          "minOSVersion": "15.0",
+          "buildVersion": "3.8.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "com.apple.security.application-groups",
+          "get-task-allow",
+          "keychain-access-groups",
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.developer.healthkit.background-delivery",
+          "com.apple.developer.healthkit",
+          "com.apple.developer.healthkit.access"
+        ],
+        "privacy": {
+          "NFCReaderUsageDescription": "The guest app is requesting for this permission.",
+          "NSAppleMusicUsageDescription": "The guest app is requesting for this permission.",
+          "NSBluetoothAlwaysUsageDescription": "The guest app is requesting for this permission.",
+          "NSBluetoothPeripheralUsageDescription": "The guest app is requesting for this permission.",
+          "NSCalendarsFullAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSCalendarsWriteOnlyAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSCameraUsageDescription": "The guest app is requesting for this permission.",
+          "NSContactsUsageDescription": "The guest app is requesting for this permission.",
+          "NSFaceIDUsageDescription": "The guest app is requesting for this permission.",
+          "NSFallDetectionUsageDescription": "The guest app is requesting for this permission.",
+          "NSGKFriendListUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthClinicalHealthRecordsShareUsageDescription": "The guest app is requesting for this permission.",
+          "NSHomeKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSIdentityUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocalNetworkUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationWhenInUseUsageDescription": "The guest app is requesting for this permission.",
+          "NSMicrophoneUsageDescription": "The guest app is requesting for this permission.",
+          "NSMotionUsageDescription": "The guest app is requesting for this permission.",
+          "NSNearbyInteractionAllowOnceUsageDescription": "The guest app is requesting for this permission.",
+          "NSNearbyInteractionUsageDescription": "The guest app is requesting for this permission.",
+          "NSPhotoLibraryAddUsageDescription": "The guest app is requesting for this permission.",
+          "NSPhotoLibraryUsageDescription": "The guest app is requesting for this permission.",
+          "NSRemindersFullAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSSensorKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSSiriUsageDescription": "The guest app is requesting for this permission.",
+          "NSSpeechRecognitionUsageDescription": "The guest app is requesting for this permission.",
+          "NSUserTrackingUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthUpdateUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthShareUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "The guest app is requesting for this permission."
+        }
+      },
+      "version": "3.8.0",
+      "versionDate": "2026-07-17",
+      "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
+      "size": 4707271
+    },
+    {
+      "name": "Clip",
+      "bundleIdentifier": "com.rileytestut.Clip",
+      "developerName": "Riley Testut",
+      "subtitle": "剪贴板管理",
+      "localizedDescription": "保留并查找复制过的内容。使用前请了解剪贴板访问权限，避免记录密码等敏感信息。",
+      "iconURL": "https://user-images.githubusercontent.com/705880/63391981-5326f800-c37a-11e9-99d8-760fd06bb601.png",
+      "tintColor": "#087E83",
+      "versions": [
+        {
+          "version": "1.2",
+          "date": "2025-06-19",
+          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/clip/1_2.ipa",
+          "size": 765019,
+          "minOSVersion": "16.0",
+          "buildVersion": "15"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "inter-app-audio",
+          "get-task-allow",
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Clip requires “Always” location permission to automatically tag clippings with your location. Your location data never leaves this device.",
+          "NSLocationWhenInUseUsageDescription": "Clip requires location permissions to automatically tag clippings with your location. Your location data never leaves this device."
+        }
+      },
+      "version": "1.2",
+      "versionDate": "2025-06-19",
+      "downloadURL": "https://cdn.altstore.io/file/altstore/apps/clip/1_2.ipa",
+      "size": 765019
+    },
+    {
+      "name": "Delta",
+      "bundleIdentifier": "com.rileytestut.Delta",
+      "developerName": "Riley Testut",
+      "subtitle": "经典游戏模拟器",
+      "localizedDescription": "多平台模拟器，支持手柄和存档。仅列出模拟器本体，不含游戏内容。",
+      "iconURL": "https://cdn.altstore.io/file/altstore/images/delta/Delta4.png",
+      "tintColor": "#7254C8",
+      "versions": [
+        {
+          "version": "2.0.1",
+          "date": "2026-10-22",
+          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/delta/2_0_1.ipa",
+          "size": 207457043,
+          "minOSVersion": "17.4",
+          "buildVersion": "178"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "get-task-allow",
+          "com.apple.developer.game-center"
+        ],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Delta uses your microphone to emulate the Nintendo DS microphone.",
+          "NSLocalNetworkUsageDescription": "Delta uses the local network to communicate with AltServer, enable JIT, and connect to Epilogue Operator devices.",
+          "NSPhotoLibraryUsageDescription": "Press “OK” to allow Delta to use images from your Photo Library as game artwork.",
+          "NSPhotoLibraryAddUsageDescription": "Please allow Delta to save screenshots to your Photo Library."
+        }
+      },
+      "version": "2.0.1",
+      "versionDate": "2026-10-22",
+      "downloadURL": "https://cdn.altstore.io/file/altstore/apps/delta/2_0_1.ipa",
+      "size": 207457043
+    },
+    {
+      "name": "Anx Reader",
+      "bundleIdentifier": "com.anxcye.anxReader",
+      "developerName": "Anxcye",
+      "subtitle": "电子书阅读",
+      "localizedDescription": "导入本地电子书，整理书架、批注和阅读进度。",
+      "iconURL": "https://raw.githubusercontent.com/Anxcye/anx-reader/v1.14.0/ios/Runner/Assets.xcassets/AppIcon.appiconset/Anx-logo.png",
+      "tintColor": "#915120",
+      "versions": [
+        {
+          "version": "1.14.0",
+          "date": "2026-03-19",
+          "downloadURL": "https://github.com/Anxcye/anx-reader/releases/download/v1.14.0/Anx-Reader-ios-1.14.0-unsigned.ipa",
+          "size": 28677588,
+          "minOSVersion": "15.2",
+          "buildVersion": "6321"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "We need access to your photo library to save images.",
+          "NSPhotoLibraryUsageDescription": "We need access to your photo library to save images."
+        }
+      },
+      "version": "1.14.0",
+      "versionDate": "2026-03-19",
+      "downloadURL": "https://github.com/Anxcye/anx-reader/releases/download/v1.14.0/Anx-Reader-ios-1.14.0-unsigned.ipa",
+      "size": 28677588
+    },
+    {
+      "name": "Saber",
+      "bundleIdentifier": "com.adilhanney.saber",
+      "developerName": "Saber",
+      "subtitle": "手写笔记",
+      "localizedDescription": "手写、画图、标注文档。可离线记录笔记。",
+      "iconURL": "https://raw.githubusercontent.com/Saber-notes/saber/v1.38.0/assets/icon/icon.png",
+      "tintColor": "#2460A7",
+      "versions": [
+        {
+          "version": "1.38.0",
+          "date": "2026-11-21",
+          "downloadURL": "https://github.com/saber-notes/saber/releases/download/v1.38.0/Saber_v1.38.0.ipa",
+          "size": 41255445,
+          "minOSVersion": "15.0",
+          "buildVersion": "138000"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryUsageDescription": "Include your photos in your notes",
+          "NSCameraUsageDescription": "Take photos to add to your notes"
+        }
+      },
+      "version": "1.38.0",
+      "versionDate": "2026-11-21",
+      "downloadURL": "https://github.com/saber-notes/saber/releases/download/v1.38.0/Saber_v1.38.0.ipa",
+      "size": 41255445
+    },
+    {
+      "name": "Kelivo",
+      "bundleIdentifier": "psyche.kelivo",
+      "developerName": "Chevey339",
+      "subtitle": "AI 对话客户端",
+      "localizedDescription": "连接自己选定的模型服务。需自行配置服务，订阅源不提供账号或密钥。",
+      "iconURL": "https://raw.githubusercontent.com/Chevey339/kelivo/v1.3.10/assets/app_icon.png",
+      "tintColor": "#2460A7",
+      "versions": [
+        {
+          "version": "1.3.10",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/Chevey339/kelivo/releases/download/v1.3.10/Kelivo_ios_1.3.10%2B95.ipa",
+          "size": 55740946,
+          "minOSVersion": "15.0",
+          "buildVersion": "95"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.healthkit",
+          "com.apple.developer.weatherkit",
+          "com.apple.security.application-groups",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSCalendarsFullAccessUsageDescription": "Kelivo 需要访问日历，以便 AI 助手在您授权后查询和创建日程。日程内容可能会发送给您选择的 AI 服务以生成回答。 / Kelivo needs calendar access so the AI assistant can query and create events when you enable the calendar tools. Event content may be sent to the AI provider you selected to generate answers.",
+          "NSCalendarsUsageDescription": "Kelivo 需要访问日历，以便 AI 助手在您授权后查询和创建日程。日程内容可能会发送给您选择的 AI 服务以生成回答。 / Kelivo needs calendar access so the AI assistant can query and create events when you enable the calendar tools. Event content may be sent to the AI provider you selected to generate answers.",
+          "NSCameraUsageDescription": "Kelivo 需要使用相机拍摄照片，以便您将图片发送给 AI 助手进行分析。您可以选择是否上传照片。 / Kelivo uses the camera to capture photos that you can share with AI assistants for analysis. Your photo may be uploaded by your choice.",
+          "NSHealthShareUsageDescription": "Kelivo 需要读取您选择的健康数据，以便生成健康活动摘要。摘要可能会发送给您选择的 AI 服务以生成回答。 / Kelivo needs to read the health data you choose so it can build an activity summary. That summary may be sent to the AI provider you selected to generate answers.",
+          "NSHealthUpdateUsageDescription": "Kelivo 不会写入健康数据。此说明仅用于满足系统对 HealthKit 的要求。 / Kelivo does not write health data. This description is required by HealthKit.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "仅当您开启定位辅助保活且有后台任务时，Kelivo 使用低精度定位辅助执行，不保存或发送坐标。 / When you enable location-assisted execution, Kelivo uses coarse location only during current background tasks. These coordinates are not stored or transmitted.",
+          "NSLocationWhenInUseUsageDescription": "Kelivo 可按您的选择使用定位提供天气或位置工具（工具定位可能发送给您选择的 AI 服务），也可在您开启辅助保活后，用低精度定位维持当前后台任务；保活坐标不会保存或发送。 / Kelivo uses location for location and weather tools you request (tool coordinates may be sent to your chosen AI provider), or coarse location to support current background tasks when you enable that option. Keep-alive coordinates are not stored or transmitted.",
+          "NSMicrophoneUsageDescription": "Kelivo 使用麦克风录制您主动提交的语音并转换为文字；我们不会收集这些信息。 / Kelivo uses the microphone to record audio you choose to submit for transcription; Kelivo does not collect this information.",
+          "NSPhotoLibraryAddUsageDescription": "允许保存图片到相册，您的数据将保存在本地。/ Allow saving images to your photo library.Your data will be saved locally.",
+          "NSPhotoLibraryUsageDescription": "允许访问相册以选择头像图片 / Allow access to your photos to pick an avatar.",
+          "NSRemindersFullAccessUsageDescription": "Kelivo 需要访问提醒事项，以便在您确认后查询、创建和完成提醒。提醒内容可能会发送给您选择的 AI 服务以生成回答。 / Kelivo needs reminders access so it can query, create, and complete reminders after you confirm. Reminder content may be sent to the AI provider you selected to generate answers.",
+          "NSRemindersUsageDescription": "Kelivo 需要访问提醒事项，以便在您确认后查询、创建和完成提醒。提醒内容可能会发送给您选择的 AI 服务以生成回答。 / Kelivo needs reminders access so it can query, create, and complete reminders after you confirm. Reminder content may be sent to the AI provider you selected to generate answers.",
+          "NSSpeechRecognitionUsageDescription": "Kelivo 使用系统语音识别将您主动录制的语音转换为文字。您的数据由系统处理；我们不会收集这些信息。 / Kelivo uses system speech recognition to turn audio you choose to record into text. Your data is processed by the system; Kelivo does not collect this information."
+        }
+      },
+      "version": "1.3.10",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://github.com/Chevey339/kelivo/releases/download/v1.3.10/Kelivo_ios_1.3.10%2B95.ipa",
+      "size": 55740946
+    },
+    {
+      "name": "Aidoku",
+      "bundleIdentifier": "app.aidoku.Aidoku",
+      "developerName": "Aidoku",
+      "subtitle": "漫画阅读器",
+      "localizedDescription": "管理本地或个人授权的漫画库。这里只提供阅读器，不附带漫画和第三方内容源。",
+      "iconURL": "https://aidoku.app/images/apple-touch-icon.png",
+      "tintColor": "#915120",
+      "versions": [
+        {
+          "version": "0.9.1",
+          "date": "2026-11-30",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+          "size": 15039389,
+          "minOSVersion": "15.0",
+          "buildVersion": "2"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment",
+          "com.apple.developer.icloud-container-environment",
+          "com.apple.developer.icloud-container-identifiers",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.ubiquity-container-identifiers",
+          "com.apple.developer.ubiquity-kvstore-identifier",
+          "com.apple.developer.user-fonts"
+        ],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Aidoku needs FaceID permissions for user-defined settings",
+          "NSLocalNetworkUsageDescription": "Aidoku needs permission to connect to local Komga and Kavita servers",
+          "NSPhotoLibraryUsageDescription": "Aidoku needs permission to save pages in your photo library"
+        }
+      },
+      "version": "0.9.1",
+      "versionDate": "2026-11-30",
+      "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+      "size": 15039389
+    },
+    {
+      "name": "PiliPlus",
+      "bundleIdentifier": "com.example.piliplus",
+      "developerName": "PiliPlus",
+      "subtitle": "哔哩哔哩客户端",
+      "localizedDescription": "非官方开源客户端。账号和视频内容由原视频平台管理。",
+      "iconURL": "https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/2.2.1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "#AA3858",
+      "versions": [
+        {
+          "version": "2.2.1",
+          "date": "2026-11-14",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
+          "size": 25053075,
+          "minOSVersion": "15.0",
+          "buildVersion": "5655"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "App需要您的同意,才能访问媒体资料库",
+          "NSCameraUsageDescription": "App需要您的同意,才能访问相册",
+          "NSLocalNetworkUsageDescription": "需要访问本地网络以发现和连接 DLNA 投屏设备",
+          "NSPhotoLibraryUsageDescription": "请允许APP保存图片到相册"
+        }
+      },
+      "version": "2.2.1",
+      "versionDate": "2026-11-14",
+      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
+      "size": 25053075
+    },
+    {
+      "name": "Songloft",
+      "bundleIdentifier": "com.songloft.songloftFlutter",
+      "developerName": "Songloft",
+      "subtitle": "音乐播放器",
+      "localizedDescription": "管理和播放自己的音乐。仅提供播放器，不附带音乐内容或插件。",
+      "iconURL": "https://raw.githubusercontent.com/songloft-org/songloft-player-flutter/v2.13.15/assets/icons/app_icon.png",
+      "tintColor": "#AA3858",
+      "versions": [
+        {
+          "version": "2.13.15",
+          "date": "2026-12-04",
+          "downloadURL": "https://github.com/songloft-org/songloft-player-flutter/releases/download/v2.13.15/songloft-ios-nosign.ipa",
+          "size": 31666019,
+          "minOSVersion": "13.0",
+          "buildVersion": "1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "本地模式播放时，需要访问局域网内的设备（如小爱音箱）以支持投屏功能。"
+        }
+      },
+      "version": "2.13.15",
+      "versionDate": "2026-12-04",
+      "downloadURL": "https://github.com/songloft-org/songloft-player-flutter/releases/download/v2.13.15/songloft-ios-nosign.ipa",
+      "size": 31666019
+    },
+    {
+      "name": "Yattee",
+      "bundleIdentifier": "stream.yattee.app",
+      "developerName": "Yattee",
+      "subtitle": "视频播放器",
+      "localizedDescription": "开源视频播放器。部分在线功能取决于所连接的服务。",
+      "iconURL": "https://raw.githubusercontent.com/yattee/yattee/v1.5.1/Shared/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024.png",
+      "tintColor": "#AA3858",
+      "versions": [
+        {
+          "version": "1.5.1",
+          "date": "2024-01-28",
+          "downloadURL": "https://github.com/yattee/yattee/releases/download/v1.5.1/Yattee-1.5.1-iOS.ipa",
+          "size": 20792685,
+          "minOSVersion": "14.0",
+          "buildVersion": "174"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Need camera access to take pictures"
+        }
+      },
+      "version": "1.5.1",
+      "versionDate": "2024-01-28",
+      "downloadURL": "https://github.com/yattee/yattee/releases/download/v1.5.1/Yattee-1.5.1-iOS.ipa",
+      "size": 20792685
+    },
+    {
+      "name": "Code App",
+      "bundleIdentifier": "thebaselab.VS-Code",
+      "developerName": "The Baselab",
+      "subtitle": "代码编辑器",
+      "localizedDescription": "在手机上浏览和编辑项目文件。侧载版的部分扩展或运行环境可能受限。",
+      "iconURL": "https://thebaselab.com/code/icon-256.png",
+      "tintColor": "#2460A7",
+      "versions": [
+        {
+          "version": "1.12.4",
+          "date": "2026-11-23",
+          "downloadURL": "https://github.com/thebaselab/codeapp/releases/download/1.12.4/Code.ipa",
+          "size": 386723038,
+          "minOSVersion": "16.0",
+          "buildVersion": "336"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.developer.user-fonts",
+          "com.apple.security.app-sandbox",
+          "com.apple.security.application-groups",
+          "com.apple.security.network.client",
+          "com.apple.security.network.server"
+        ],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "Access to Photo Library is required to save images.",
+          "NSFaceIDUsageDescription": "Authentication with Face ID"
+        }
+      },
+      "version": "1.12.4",
+      "versionDate": "2026-11-23",
+      "downloadURL": "https://github.com/thebaselab/codeapp/releases/download/1.12.4/Code.ipa",
+      "size": 386723038
+    },
+    {
+      "name": "iSH",
+      "bundleIdentifier": "app.ish.iSH",
+      "developerName": "Theodore Dubois and contributors",
+      "subtitle": "本地 Linux 终端",
+      "localizedDescription": "在 iPhone 上使用轻量级 Linux 命令行环境。",
+      "iconURL": "https://ish.app/assets/icon-full.png",
+      "tintColor": "#136855",
+      "versions": [
+        {
+          "version": "1.3.3",
+          "date": "2026-08-22",
+          "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/813/iSH.ipa",
+          "size": 4602446,
+          "minOSVersion": "11.0",
+          "buildVersion": "813"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.user-fonts",
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Programs running in iSH will be allowed to track your location in the background.",
+          "NSLocationWhenInUseUsageDescription": "Programs running in iSH will be allowed to see your location.",
+          "NSLocationAlwaysUsageDescription": "Programs running in iSH will be allowed to track your location in the background.",
+          "NSLocalNetworkUsageDescription": "This is required for connecting to localhost and using the ping command."
+        }
+      },
+      "version": "1.3.3",
+      "versionDate": "2026-08-22",
+      "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/813/iSH.ipa",
+      "size": 4602446
+    },
+    {
+      "name": "iTorrent",
+      "bundleIdentifier": "com.xitrix.iTorrent2",
+      "developerName": "XITRIX",
+      "subtitle": "文件下载",
+      "localizedDescription": "用于下载开源软件、公开数据等已获授权的文件，不附带资源链接。",
+      "iconURL": "https://raw.githubusercontent.com/XITRIX/iTorrent/v2.3.0-1/iTorrent/Core/Assets/Assets.xcassets/AppIcons/AppIcon-Blue.appiconset/AppIcon-Blue.png",
+      "tintColor": "#136855",
+      "versions": [
+        {
+          "version": "2.3.0",
+          "date": "2026-12-01",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
+          "size": 25073464,
+          "minOSVersion": "16.0",
+          "buildVersion": "1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.app-sandbox",
+          "com.apple.security.application-groups",
+          "com.apple.security.files.user-selected.read-write",
+          "com.apple.security.network.client",
+          "com.apple.security.network.server",
+          "com.apple.security.personal-information.location"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "iTorrent uses the local network to discover playback devices and cast video on your network."
+        }
+      },
+      "version": "2.3.0",
+      "versionDate": "2026-12-01",
+      "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
+      "size": 25073464
+    },
+    {
+      "name": "UTM SE",
+      "bundleIdentifier": "com.utmapp.UTM-SE",
+      "developerName": "UTM",
+      "subtitle": "虚拟机模拟器",
+      "localizedDescription": "无需 JIT 的 SE 版，可运行轻量级操作系统。性能依设备而异，不含系统镜像。",
+      "iconURL": "https://raw.githubusercontent.com/utmapp/UTM/v5.0.9-2/Platform/Assets.xcassets/AppIcon.appiconset/Icon.png",
+      "tintColor": "#594BBF",
+      "versions": [
+        {
+          "version": "5.0.9",
+          "date": "2026-11-18",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-SE.ipa",
+          "size": 237418770,
+          "minOSVersion": "15.0",
+          "buildVersion": "132"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "The virtual machine may access the local network. UTM may also use the network to communicate with local servers.",
+          "NSMicrophoneUsageDescription": "Permission is required for any virtual machine to record from the microphone."
+        }
+      },
+      "version": "5.0.9",
+      "versionDate": "2026-11-18",
+      "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-SE.ipa",
+      "size": 237418770
+    },
+    {
+      "name": "UTM Remote",
+      "bundleIdentifier": "com.utmapp.UTM-Remote",
+      "developerName": "UTM",
+      "subtitle": "远程虚拟机客户端",
+      "localizedDescription": "连接自己管理的 UTM 主机。此版本是远程客户端，不是本地模拟器。",
+      "iconURL": "https://raw.githubusercontent.com/utmapp/UTM/v5.0.9-2/Platform/Assets.xcassets/AppIcon-Remote.appiconset/Icon.png",
+      "tintColor": "#136855",
+      "versions": [
+        {
+          "version": "5.0.9",
+          "date": "2026-11-18",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-Remote.ipa",
+          "size": 37685697,
+          "minOSVersion": "15.0",
+          "buildVersion": "132"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "UTM uses the local network to find and connect to UTM Remote servers.",
+          "NSMicrophoneUsageDescription": "Permission is required for any virtual machine to record from the microphone."
+        }
+      },
+      "version": "5.0.9",
+      "versionDate": "2026-11-18",
+      "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-Remote.ipa",
+      "size": 37685697
+    },
+    {
+      "name": "VCMI",
+      "bundleIdentifier": "eu.vcmi.vcmiclient",
+      "developerName": "VCMI Team",
+      "subtitle": "开源策略游戏引擎",
+      "localizedDescription": "仅提供引擎，需要自备合法取得的原版游戏数据。",
+      "iconURL": "https://raw.githubusercontent.com/vcmi/vcmi/1.7.5/clientapp/icons/vcmiclient.512x512.png",
+      "tintColor": "#594BBF",
+      "versions": [
+        {
+          "version": "1.7.5",
+          "date": "2026-08-15",
+          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.7.5/VCMI-iOS.ipa",
+          "size": 28187923,
+          "minOSVersion": "12.0",
+          "buildVersion": "2026-08-13-6901839"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.7.5",
+      "versionDate": "2026-08-15",
+      "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.7.5/VCMI-iOS.ipa",
+      "size": 28187923
+    },
+    {
+      "name": "Silverphase",
+      "bundleIdentifier": "com.silverphase.editor",
+      "developerName": "akinal5765-byte",
+      "subtitle": "胶片调色与冲印",
+      "localizedDescription": "尝试不同的胶片、相纸、颗粒和画幅，把手机拍的日常照片做成胶片风格。照片在设备上处理。",
+      "iconURL": "https://raw.githubusercontent.com/akinal5765-byte/Silverphase/v1.1.1/screenshots/app-icon.png",
+      "tintColor": "#925225",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-11-02",
+          "downloadURL": "https://github.com/akinal5765-byte/Silverphase/releases/download/v1.1.1/Silverphase-1.1.1-iOS-unsigned.ipa",
+          "size": 92284015,
+          "minOSVersion": "18.0",
+          "buildVersion": "3"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "将你选择的胶片成片保存到照片图库。"
+        }
+      },
+      "version": "1.1.1",
+      "versionDate": "2026-11-02",
+      "downloadURL": "https://github.com/akinal5765-byte/Silverphase/releases/download/v1.1.1/Silverphase-1.1.1-iOS-unsigned.ipa",
+      "size": 92284015
+    },
+    {
+      "name": "ClassiPod",
+      "bundleIdentifier": "com.adeeteya.classipod",
+      "developerName": "Aditya R",
+      "subtitle": "复古转盘听歌",
+      "localizedDescription": "用经典转盘风格的界面听自己的本地音乐。需要先准备可访问的音频文件，不含曲库。",
+      "iconURL": "https://raw.githubusercontent.com/adeeteya/Classipod/2.1.0/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "tintColor": "#536989",
+      "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-10-01",
+          "downloadURL": "https://github.com/adeeteya/Classipod/releases/download/2.1.0/Classipod-iOS.ipa",
+          "size": 11273363,
+          "minOSVersion": "15.0",
+          "buildVersion": "27"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "Runner requires access to media library"
+        }
+      },
+      "version": "2.1.0",
+      "versionDate": "2026-10-01",
+      "downloadURL": "https://github.com/adeeteya/Classipod/releases/download/2.1.0/Classipod-iOS.ipa",
+      "size": 11273363
+    },
+    {
+      "name": "知新 ZFeed",
+      "bundleIdentifier": "com.mcxen.ZFeed",
+      "developerName": "mcxen",
+      "subtitle": "中文 RSS 与长文",
+      "localizedDescription": "聚合喜欢的网站和专栏。支持本地 RSS 订阅，无需账号即可阅读；也可选用 Feedly 或 Inoreader。",
+      "iconURL": "https://raw.githubusercontent.com/mcxen/ZFeed/v0.0.4/src/assets/images/icon.png",
+      "tintColor": "#147461",
+      "versions": [
+        {
+          "version": "0.0.4",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/mcxen/ZFeed/releases/download/v0.0.4/zfeed-v0.0.4-unsigned.ipa",
+          "size": 16381006,
+          "minOSVersion": "16.4",
+          "buildVersion": "1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Allow app to access your camera",
+          "NSFaceIDUsageDescription": "Allow app to access your Face ID biometric data.",
+          "NSMicrophoneUsageDescription": "Allow app to access your microphone",
+          "NSPhotoLibraryAddUsageDescription": "Allow app to save photos",
+          "NSPhotoLibraryUsageDescription": "允许知新访问你的照片，以便保存文章配图。"
+        }
+      },
+      "version": "0.0.4",
+      "versionDate": "2026-12-02",
+      "downloadURL": "https://github.com/mcxen/ZFeed/releases/download/v0.0.4/zfeed-v0.0.4-unsigned.ipa",
+      "size": 16381006
+    },
+    {
+      "name": "NipaPlay",
+      "bundleIdentifier": "com.aimessoft.nipaplay",
+      "developerName": "AimesSoft",
+      "subtitle": "本地视频与多字幕",
+      "localizedDescription": "播放自己的视频，切换字幕和音轨，也可连接个人媒体库。应用不附带影视资源。",
+      "iconURL": "https://raw.githubusercontent.com/AimesSoft/NipaPlay-Reload/v1.11.13/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "#3E6298",
+      "versions": [
+        {
+          "version": "1.11.13",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/AimesSoft/NipaPlay-Reload/releases/download/v1.11.13/NipaPlay_1.11.13_iOS_arm64.ipa",
+          "size": 86748921,
+          "minOSVersion": "15.0",
+          "buildVersion": "1.11.13"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "NipaPlay 需要使用相机拍摄远程访问二维码以连接共享媒体库和遥控器。",
+          "NSDocumentsFolderUsageDescription": "NipaPlay 需要访问文稿目录以管理您的文件。",
+          "NSLocalNetworkUsageDescription": "NipaPlay 需要访问本地网络以发现局域网设备、启用远程访问并共享本机媒体库。",
+          "NSPhotoLibraryAddUsageDescription": "NipaPlay 需要将截图保存到相册。",
+          "NSPhotoLibraryUsageDescription": "NipaPlay需要访问您的相册以上传和选择视频文件。"
+        }
+      },
+      "version": "1.11.13",
+      "versionDate": "2026-12-10",
+      "downloadURL": "https://github.com/AimesSoft/NipaPlay-Reload/releases/download/v1.11.13/NipaPlay_1.11.13_iOS_arm64.ipa",
+      "size": 86748921
+    },
+    {
+      "name": "Fladder",
+      "bundleIdentifier": "nl.jknaapen.fladder",
+      "developerName": "DonutWare",
+      "subtitle": "家庭影音库",
+      "localizedDescription": "用手机浏览和播放自己的 Jellyfin 影音库。需已有可访问的 Jellyfin 服务器及账户。",
+      "iconURL": "https://raw.githubusercontent.com/donUTware/Fladder/v0.12.1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "#4D58BF",
+      "versions": [
+        {
+          "version": "0.12.1",
+          "date": "2026-11-20",
+          "downloadURL": "https://github.com/DonutWare/Fladder/releases/download/v0.12.1/Fladder-iOS-0.12.1.ipa",
+          "size": 36768050,
+          "minOSVersion": "15.0",
+          "buildVersion": "884"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.12.1",
+      "versionDate": "2026-11-20",
+      "downloadURL": "https://github.com/DonutWare/Fladder/releases/download/v0.12.1/Fladder-iOS-0.12.1.ipa",
+      "size": 36768050
+    },
+    {
+      "name": "JellyBook",
+      "bundleIdentifier": "com.KaraWilson.JellyBook",
+      "developerName": "JellyBookOrg",
+      "subtitle": "家庭书库与漫画",
+      "localizedDescription": "连接自己的 Jellyfin 服务器，阅读书籍和漫画。需已有个人书库和登录账号。",
+      "iconURL": "https://raw.githubusercontent.com/JellyBookOrg/JellyBook/v1.4.2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "#8A519A",
+      "versions": [
+        {
+          "version": "1.4.2",
+          "date": "2026-10-26",
+          "downloadURL": "https://github.com/JellyBookOrg/JellyBook/releases/download/v1.4.2/JellyBook-Release.ipa",
+          "size": 14674453,
+          "minOSVersion": "15.0",
+          "buildVersion": "28"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryUsageDescription": "Allow user to upload images to their server or local device to change ebook covers"
+        }
+      },
+      "version": "1.4.2",
+      "versionDate": "2026-10-26",
+      "downloadURL": "https://github.com/JellyBookOrg/JellyBook/releases/download/v1.4.2/JellyBook-Release.ipa",
+      "size": 14674453
+    },
+    {
+      "name": "小果影视",
+      "bundleIdentifier": "com.yingshib.xg",
+      "developerName": "Xanerix",
+      "subtitle": "GuoApp · 画中画追剧",
+      "localizedDescription": "内置红果，其他来源在「我的 → 模块」中管理。打开「设置 → 播放 → 离开应用时自动小窗」，解码方式选「默认」，可试视频画中画。",
+      "iconURL": "https://raw.githubusercontent.com/Xanerix/guoapp/app-v2.0.6-118/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "#16765C",
+      "versions": [
+        {
+          "version": "2.0.6",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.6-118/guoapp-2.0.6%2B118-ios-unsigned.ipa",
+          "size": 49682434,
+          "minOSVersion": "15.5",
+          "buildVersion": "118"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.0.6",
+      "versionDate": "2026-12-02",
+      "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.6-118/guoapp-2.0.6%2B118-ios-unsigned.ipa",
+      "size": 49682434
+    },
+    {
+      "name": "Marco Movie",
+      "bundleIdentifier": "com.pilipala.marcoMovie",
+      "developerName": "Pilipala9919",
+      "subtitle": "聚合点播与直播 · 画中画",
+      "localizedDescription": "需自行导入有权使用的片源或直播列表。可跨源搜索、选集和续播。播放时优先用 AVPlayer，部分格式切到 MPV 后无法开启系统画中画。",
+      "iconURL": "https://raw.githubusercontent.com/Pilipala9919/MarcoMovie/ios-v0.8.12/docs/images/app-icon-512.png",
+      "tintColor": "#9B6727",
+      "versions": [
+        {
+          "version": "0.8.12",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.12/MarcoMovie-0.8.12-ios-iphone-ipad-unsigned.ipa",
+          "size": 62500967,
+          "minOSVersion": "15.0",
+          "buildVersion": "119"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "用于扫描电视或电脑端二维码，快速绑定 WebDAV 与局域网同步配置。",
+          "NSFaceIDUsageDescription": "用于解锁隐私空间并保护本地收藏与观看记录。",
+          "NSLocalNetworkUsageDescription": "用于发现局域网投屏电视（DLNA/AirPlay）、局域网点对点同步及连接局域网 Emby 服务器与片源。",
+          "NSPhotoLibraryUsageDescription": "用于从系统相册选取个人中心头像照片。"
+        }
+      },
+      "version": "0.8.12",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.12/MarcoMovie-0.8.12-ios-iphone-ipad-unsigned.ipa",
+      "size": 62500967
+    },
+    {
+      "name": "Cineo",
+      "bundleIdentifier": "com.benson.cineo.cineoFlutter",
+      "developerName": "benson-singapore",
+      "subtitle": "多源搜片 · 画中画",
+      "localizedDescription": "初次打开是演示片库。请在「视频源」添加兼容 MacCMS 的授权来源并设为默认。播放页可切换线路、进入系统画中画。",
+      "iconURL": "https://raw.githubusercontent.com/benson-singapore/cineo-flutter/v1.3.13/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "#435CA6",
+      "versions": [
+        {
+          "version": "1.3.13",
+          "date": "2026-12-13",
+          "downloadURL": "https://github.com/benson-singapore/cineo-flutter/releases/download/v1.3.13/Cineo-v1.3.13-ios-unsigned.ipa",
+          "size": 9396924,
+          "minOSVersion": "15.0",
+          "buildVersion": "20"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.3.13",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://github.com/benson-singapore/cineo-flutter/releases/download/v1.3.13/Cineo-v1.3.13-ios-unsigned.ipa",
+      "size": 9396924
+    }
+  ],
+  "news": [],
+  "iconURL": "https://wanglutong1991.github.io/ipa-source/source-icon.png"
+}

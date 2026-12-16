@@ -1,0 +1,178 @@
+{
+  "name": "拾光 · 单机小游戏",
+  "identifier": "io.github.wanglutong1991.ipa-source.games",
+  "subtitle": "单机休闲与冒险 · iOS 18.3",
+  "description": "单机游戏。已核对所列版本的系统要求和安装包地址，不代表在 LiveContainer 或 iPhone 真机上运行过。",
+  "sourceURL": "https://wanglutong1991.github.io/ipa-source/games.json",
+  "website": "https://github.com/wanglutong1991/ipa-source/blob/main/games.json",
+  "tintColor": "#366C54",
+  "apps": [
+    {
+      "name": "StarryHook",
+      "bundleIdentifier": "com.starryhook.game",
+      "developerName": "jzechen",
+      "subtitle": "钓鱼与收集",
+      "localizedDescription": "挑个钓点，甩竿等鱼咬钩，再用收获换装备。一个人玩不用登录。相机和本地网络只用于双人配对，单机可跳过。作者发布版 v0.2.2，包内标为 1.0。",
+      "iconURL": "https://raw.githubusercontent.com/jzechen/StarryHook/v0.2.2/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
+      "tintColor": "#1D717A",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/jzechen/StarryHook/releases/download/v0.2.2/StarryHook_0.2.2-ios-unsigned.ipa",
+          "size": 8974865,
+          "minOSVersion": "15.0",
+          "buildVersion": "1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "扫描房主的二维码以加入双人联机",
+          "NSLocalNetworkUsageDescription": "与同一 Wi-Fi 下的对方设备建立双人联机连接"
+        }
+      },
+      "version": "1.0",
+      "versionDate": "2026-12-11",
+      "downloadURL": "https://github.com/jzechen/StarryHook/releases/download/v0.2.2/StarryHook_0.2.2-ios-unsigned.ipa",
+      "size": 8974865
+    },
+    {
+      "name": "Santa Game",
+      "bundleIdentifier": "com.greencoolerapple.santagame",
+      "developerName": "brEnoCooler98",
+      "subtitle": "雪橇竞速与接礼物",
+      "localizedDescription": "沿雪道左右转向，避开树和岩石，踩中加速带就有机会反超。另有接礼物、躲避手电和雪城逃脱。英文界面，比赛能赚金币。",
+      "iconURL": "https://raw.githubusercontent.com/brenocooler98/Santa-Game/v0.1.0/ios/data/Media.xcassets/AppIcon.appiconset/app-store-icon-1024@1x.png",
+      "tintColor": "#B34738",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-11-07",
+          "downloadURL": "https://github.com/brenocooler98/Santa-Game/releases/download/v0.1.0/Santa-iOS.ipa",
+          "size": 29877173,
+          "minOSVersion": "12.0",
+          "buildVersion": "1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.1.0",
+      "versionDate": "2026-11-07",
+      "downloadURL": "https://github.com/brenocooler98/Santa-Game/releases/download/v0.1.0/Santa-iOS.ipa",
+      "size": 29877173
+    },
+    {
+      "name": "Cardstead",
+      "bundleIdentifier": "com.pscott.cardstead",
+      "developerName": "p-scott-0",
+      "subtitle": "卡牌村庄经营",
+      "localizedDescription": "把村民拖到资源卡上采集，做饭、换钱，再扩大村庄。每天结束前，记得给村民留够吃的。横屏，需 A12 或更新芯片。作者使用滚动下载地址，本次核对的是 0.5.0。",
+      "iconURL": "https://raw.githubusercontent.com/p-scott-0/cardstead/latest/icon_ios_1024.png",
+      "tintColor": "#816130",
+      "versions": [
+        {
+          "version": "0.5.0",
+          "date": "2026-07-28",
+          "downloadURL": "https://github.com/p-scott-0/cardstead/releases/download/latest/Cardstead.ipa",
+          "size": 27740039,
+          "minOSVersion": "14.0",
+          "buildVersion": "0.5.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.5.0",
+      "versionDate": "2026-07-28",
+      "downloadURL": "https://github.com/p-scott-0/cardstead/releases/download/latest/Cardstead.ipa",
+      "size": 27740039
+    },
+    {
+      "name": "余烬 · Last Ember",
+      "bundleIdentifier": "com.hjm91517.lastember",
+      "developerName": "hjm91517",
+      "subtitle": "中文生存冒险",
+      "localizedDescription": "每天只有三次行动，找补给、赶路还是休息？一路向白塔灯塔前进，选择会影响结局。竖屏，自动存档，适合分几次玩。",
+      "iconURL": "https://raw.githubusercontent.com/hjm91517/last-ember/v1.0.0/LastEmber/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#99483A",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-10-25",
+          "downloadURL": "https://github.com/hjm91517/last-ember/releases/download/v1.0.0/LastEmber-unsigned.ipa",
+          "size": 1498582,
+          "minOSVersion": "16.0",
+          "buildVersion": "1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.0",
+      "versionDate": "2026-10-25",
+      "downloadURL": "https://github.com/hjm91517/last-ember/releases/download/v1.0.0/LastEmber-unsigned.ipa",
+      "size": 1498582
+    },
+    {
+      "name": "Brogue CE 中文版",
+      "bundleIdentifier": "com.broguece.ios-zh",
+      "developerName": "asac123",
+      "subtitle": "回合制地牢探险",
+      "localizedDescription": "每局地牢都不同。一步步探索，找到护身符再想办法逃出来。关键物品有中英对照。作者发布文件名标为 1.16，订阅版本按包内的 1.15.1 显示。",
+      "iconURL": "https://raw.githubusercontent.com/asac123/BrogueCE-1.15.1-zh-ios/v8.0/ios/iBrogueCE_iPad/Images.xcassets/AppIcon.appiconset/iBrogue%20logo1521024.png",
+      "tintColor": "#475791",
+      "versions": [
+        {
+          "version": "1.15.1",
+          "date": "2026-12-12",
+          "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v8.0/BrogueCE-1.16-zh-ios-unsigned.ipa",
+          "size": 1502380,
+          "minOSVersion": "15.0",
+          "buildVersion": "1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.15.1",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v8.0/BrogueCE-1.16-zh-ios-unsigned.ipa",
+      "size": 1502380
+    },
+    {
+      "name": "OpenTrail",
+      "bundleIdentifier": "com.danheskett.opentrail",
+      "developerName": "Dan Heskett",
+      "subtitle": "复古车队旅行",
+      "localizedDescription": "带着车队向西出发，安排口粮、控制行程，遇到河流时选择怎样过河。手机版是像素画面、触屏操作，英文为主。",
+      "iconURL": "https://raw.githubusercontent.com/dannyheskett/opentrail/release-11/ios/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#476633",
+      "versions": [
+        {
+          "version": "1.0.11",
+          "date": "2026-10-27",
+          "downloadURL": "https://github.com/dannyheskett/opentrail/releases/download/release-11/opentrail-build-11-ios-arm64.ipa",
+          "size": 1548112,
+          "minOSVersion": "15.0",
+          "buildVersion": "11"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.11",
+      "versionDate": "2026-10-27",
+      "downloadURL": "https://github.com/dannyheskett/opentrail/releases/download/release-11/opentrail-build-11-ios-arm64.ipa",
+      "size": 1548112
+    }
+  ],
+  "news": [],
+  "iconURL": "https://wanglutong1991.github.io/ipa-source/source-icon.png"
+}
