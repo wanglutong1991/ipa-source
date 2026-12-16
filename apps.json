@@ -9,6 +9,73 @@
   "tintColor": "#1757C9",
   "apps": [
     {
+      "name": "Prism",
+      "bundleIdentifier": "com.nightvibes.prism.39A8Q3T3TR",
+      "developerName": "NightVibes33",
+      "subtitle": "动态壁纸 · 实况照片图库",
+      "localizedDescription": "在 Live Photos 栏挑选动态壁纸并保存到相册。iOS 18 可把符合条件的实况照片设为唤醒时播放的锁屏墙纸。图库需要联网，不是上滑解锁变身。",
+      "iconURL": "https://raw.githubusercontent.com/NightVibes33/wall-pics-ios/prism-unsigned-b858a32/assets/icon/ios.png",
+      "tintColor": "#8056D8",
+      "downloadURL": "https://github.com/NightVibes33/wall-pics-ios/releases/download/prism-unsigned-b858a32/Prism-unsigned.ipa",
+      "version": "3.0.8",
+      "versionDate": "2026-06-03",
+      "size": 24147518,
+      "versions": [
+        {
+          "version": "3.0.8",
+          "buildVersion": "332",
+          "date": "2026-06-03",
+          "size": 24147518,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/NightVibes33/wall-pics-ios/releases/download/prism-unsigned-b858a32/Prism-unsigned.ipa"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.applesignin"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Přism needs camera access only when you choose to capture an image.",
+          "NSPhotoLibraryAddUsageDescription": "Přism needs permission to save wallpapers to your photo library.",
+          "NSPhotoLibraryUsageDescription": "Přism needs access to your photo library when you choose an image to save or share."
+        }
+      }
+    },
+    {
+      "name": "格式转换",
+      "bundleIdentifier": "com.formatforge.app",
+      "developerName": "AappEEEE",
+      "subtitle": "FormatForge · 视频转实况壁纸",
+      "localizedDescription": "选择自己的短视频，输出实况照片并保存到相册。可在系统墙纸设置中选择支持动态播放的照片。使用作者 build-16 发布的版本，不直接改写系统锁屏。",
+      "iconURL": "https://raw.githubusercontent.com/AappEEEE/FormatForge/build-16/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#137BA6",
+      "downloadURL": "https://github.com/AappEEEE/FormatForge/releases/download/build-16/FormatForge-unsigned.ipa",
+      "version": "1.0.0",
+      "versionDate": "2026-12-06",
+      "size": 10382385,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-06",
+          "size": 10382385,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/AappEEEE/FormatForge/releases/download/build-16/FormatForge-unsigned.ipa"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "读取音乐资料库中的音频进行格式转换。",
+          "NSLocalNetworkUsageDescription": "在局域网内向其他设备分享转换结果。",
+          "NSMicrophoneUsageDescription": "录制音频素材后进行格式转换。",
+          "NSPhotoLibraryAddUsageDescription": "把转换完成的视频保存到相册。",
+          "NSPhotoLibraryUsageDescription": "从相册选择视频或音频进行格式转换。"
+        }
+      }
+    },
+    {
       "name": "全局高刷",
       "bundleIdentifier": "com.yoroin.globalrefresh",
       "developerName": "Yoroin / CaiWanFeng",
